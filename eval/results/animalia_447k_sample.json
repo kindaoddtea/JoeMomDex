@@ -1,0 +1,24 @@
+{
+  "config_name": "animalia_447k_sample",
+  "timestamp": "2026-10-18 11:31:52",
+  "total_images": 30,
+  "out_of_vocab": 2,
+  "top1_species_accuracy": 56.67,
+  "top5_species_accuracy": 73.33,
+  "top1_genus_accuracy": 66.67,
+  "confirmation_precision": 100.0,
+  "coverage": 16.67,
+  "avg_latency_ms": 752.5,
+  "scoring_mode": "top5_softmax",
+  "tta": "single",
+  "instant_threshold": 0.76,
+  "group_breakdown": {
+    "insects_invertebrates": {
+      "total": 30,
+      "species_top1": 56.67,
+      "genus_top1": 66.67,
+      "confirmation_precision": 100.0,
+      "confirmed_count": 5
+    }
+  }
+}

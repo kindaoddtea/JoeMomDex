@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pearl white background for launcher icon — matches icon top half -->
+    <color name="launcher_background">#F6F6F6</color>
+</resources>

@@ -1,0 +1,18 @@
+open_clip_torch>=2.24.0
+torch>=2.2.0
+torchvision>=0.17.0
+pillow>=10.0.0
+pybioclip>=1.0.0
+transformers>=4.40.0
+kokoro-onnx>=0.5.0
+onnxruntime>=1.18.0
+huggingface_hub>=0.24.0
+numpy>=1.26.0
+soundfile>=0.12.1
+opencv-python>=4.9.0
+pygame>=2.6.0
+
+# llama-cpp-python: install separately to avoid building from source
+# Linux/Mac:  pip install llama-cpp-python
+# Windows:    pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+llama-cpp-python

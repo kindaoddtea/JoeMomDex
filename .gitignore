@@ -1,0 +1,37 @@
+# ── Python ──────────────────────────────────────────
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.env
+
+# ── Large model artifacts (hosted on Hugging Face) ──
+animal-pokedex/models/
+animal-pokedex/exported_models/
+*.onnx
+*.onnx.data
+*.gguf
+*.npy
+
+# ── Data ────────────────────────────────────────────
+animal-pokedex/inputs/
+animal-pokedex/outputs/
+eval/images/
+
+# ── Android / Gradle ────────────────────────────────
+.gradle/
+.kotlin/
+.idea/
+build/
+.cxx/
+local.properties
+*.apk
+*.aab
+*.log
+
+# ── OS / Editor / Scratch ───────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+build_errors.txt

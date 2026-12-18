@@ -1,0 +1,45 @@
+{
+  "tiers": {
+    "COMMON": 0.85,
+    "UNCOMMON": 0.60,
+    "RARE": 0.35,
+    "EPIC": 0.15,
+    "LEGENDARY": 0.05
+  },
+  "rules": [
+    {"taxon": "Homo sapiens", "rank": "species", "tier": null, "comment": "cannot catch"},
+    {"taxon": "Canis lupus familiaris", "rank": "species", "tier": "COMMON"},
+    {"taxon": "Felis catus", "rank": "species", "tier": "COMMON"},
+    {"taxon": "Panthera tigris", "rank": "species", "tier": "LEGENDARY"},
+    {"taxon": "Panthera leo", "rank": "species", "tier": "LEGENDARY"},
+    {"taxon": "Ailuropoda melanoleuca", "rank": "species", "tier": "LEGENDARY"},
+    {"taxon": "Balaenoptera musculus", "rank": "species", "tier": "LEGENDARY"},
+    {"taxon": "Aptenodytes forsteri", "rank": "species", "tier": "EPIC"},
+    {"taxon": "Ursus maritimus", "rank": "species", "tier": "EPIC"},
+    {"taxon": "Gorilla gorilla", "rank": "species", "tier": "EPIC"},
+    {"taxon": "Pan troglodytes", "rank": "species", "tier": "EPIC"},
+    {"taxon": "Spheniscidae", "rank": "family", "tier": "RARE"},
+    {"taxon": "Falconidae", "rank": "family", "tier": "RARE"},
+    {"taxon": "Accipitridae", "rank": "family", "tier": "RARE"},
+    {"taxon": "Cetacea", "rank": "order", "tier": "EPIC"},
+    {"taxon": "Carnivora", "rank": "order", "tier": "RARE"},
+    {"taxon": "Primates", "rank": "order", "tier": "RARE"},
+    {"taxon": "Aves", "rank": "class", "tier": "UNCOMMON"},
+    {"taxon": "Mammalia", "rank": "class", "tier": "UNCOMMON"},
+    {"taxon": "Reptilia", "rank": "class", "tier": "UNCOMMON"},
+    {"taxon": "Amphibia", "rank": "class", "tier": "UNCOMMON"},
+    {"taxon": "Actinopterygii", "rank": "class", "tier": "UNCOMMON"},
+    {"taxon": "Insecta", "rank": "class", "tier": "COMMON"},
+    {"taxon": "Arachnida", "rank": "class", "tier": "COMMON"},
+    {"taxon": "Animalia", "rank": "kingdom", "tier": "COMMON"}
+  ],
+  "rank_factor": {
+    "species": 1.0,
+    "genus": 0.85,
+    "family": 0.70,
+    "order": 0.55,
+    "class": 0.40,
+    "phylum": 0.25,
+    "kingdom": 0.10
+  }
+}

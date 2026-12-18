@@ -1,0 +1,281 @@
+# ============================================================
+# Common Species Candidate List for BioCLIP 2 Zero-Shot Classification
+# ~250 species covering dogs, cats, birds, reptiles, insects,
+# marine life, farm/zoo animals, and Indian + global fauna.
+# One species per line. Blank lines and lines starting with # are ignored.
+# ============================================================
+
+# --- Dogs ---
+Labrador Retriever
+Golden Retriever
+German Shepherd
+Beagle
+Poodle
+Bulldog
+Rottweiler
+Siberian Husky
+Doberman Pinscher
+Dachshund
+Boxer
+Border Collie
+Shih Tzu
+Pomeranian
+Chihuahua
+Great Dane
+Dalmatian
+Maltese
+Cocker Spaniel
+Saint Bernard
+Indian Pariah Dog
+Rajapalayam Dog
+Mudhol Hound
+Rampur Greyhound
+
+# --- Cats ---
+Siamese Cat
+Persian Cat
+Maine Coon Cat
+Bengal Cat
+British Shorthair Cat
+Ragdoll Cat
+Sphynx Cat
+Scottish Fold Cat
+Abyssinian Cat
+Russian Blue Cat
+Indian Domestic Shorthair Cat
+Turkish Angora Cat
+
+# --- Wild Canids & Felids ---
+Red Fox
+Arctic Fox
+Gray Wolf
+Coyote
+African Wild Dog
+Striped Hyena
+Bengal Tiger
+African Lion
+Leopard
+Snow Leopard
+Jaguar
+Cheetah
+Indian Leopard Cat
+Clouded Leopard
+Caracal
+Serval
+Bobcat
+Puma
+Ocelot
+
+# --- Bears & Large Mammals ---
+Brown Bear
+Polar Bear
+Giant Panda
+Sun Bear
+Sloth Bear
+Indian Elephant
+African Elephant
+Asian Elephant
+White Rhinoceros
+Indian Rhinoceros
+Hippopotamus
+Giraffe
+African Buffalo
+Gaur
+Water Buffalo
+Indian Bison
+
+# --- Primates ---
+Rhesus Macaque
+Bonnet Macaque
+Langur
+Olive Baboon
+Common Chimpanzee
+Bonobo
+Western Gorilla
+Orangutan
+Ring-tailed Lemur
+Common Marmoset
+
+# --- Ungulates & Deer ---
+Indian Spotted Deer
+Chital
+Sambar Deer
+Blackbuck
+Four-horned Antelope
+Nilgai
+Indian Gazelle
+Tibetan Gazelle
+Impala
+Zebra
+Plains Zebra
+Grevy's Zebra
+Indian Wild Ass
+African Wild Ass
+Moose
+Caribou
+White-tailed Deer
+Domestic Goat
+Sheep
+Domestic Cow (Holstein)
+Indian Cow (Gir)
+Dromedary Camel
+Bactrian Camel
+
+# --- Rodents & Small Mammals ---
+Indian Giant Squirrel
+Three-striped Palm Squirrel
+Indian Porcupine
+Indian Grey Mongoose
+Slender Loris
+Malabar Giant Rat
+Common Palm Civet
+Small Indian Civet
+Binturong
+Red Panda
+Common Otter
+Indian Smooth-coated Otter
+Honey Badger
+Mongoose
+Meerkat
+Domestic Rabbit
+European Hedgehog
+
+# --- Birds of Prey ---
+Indian Peafowl
+Black Kite
+Brahminy Kite
+White-bellied Sea Eagle
+Crested Serpent Eagle
+Shikra
+Peregrine Falcon
+Common Kestrel
+Eurasian Sparrowhawk
+Barn Owl
+Spotted Owlet
+Rock Eagle-Owl
+Indian Eagle-Owl
+
+# --- Common Birds (Indian & Global) ---
+House Sparrow
+Common Myna
+Jungle Myna
+Common Kingfisher
+White-throated Kingfisher
+Indian Roller
+Hoopoe
+Asian Koel
+Greater Coucal
+Red-vented Bulbul
+Red-whiskered Bulbul
+Asian Paradise Flycatcher
+Indian Robin
+Oriental Magpie Robin
+Cattle Egret
+Little Egret
+Purple Heron
+Painted Stork
+Black-necked Stork
+Grey Heron
+Flamingo
+Rock Pigeon
+Spotted Dove
+Laughing Dove
+Rose-ringed Parakeet
+Alexandrine Parakeet
+Common Tailorbird
+Baya Weaver
+Common Rosefinch
+Pied Kingfisher
+White Ibis
+Eurasian Jackdaw
+Common Raven
+Blue Jay
+American Robin
+Mallard Duck
+Ruddy Shelduck
+Bar-headed Goose
+Greylag Goose
+
+# --- Reptiles ---
+Indian Cobra
+King Cobra
+Indian Python
+Russell's Viper
+Indian Saw-scaled Viper
+Common Rat Snake
+Garden Lizard (Oriental Garden Lizard)
+Common House Gecko
+Monitor Lizard
+Indian Star Tortoise
+Indian Flapshell Turtle
+Saltwater Crocodile
+Mugger Crocodile
+Gharial
+Chameleon
+Green Iguana
+Komodo Dragon
+Gila Monster
+
+# --- Amphibians ---
+Indian Bullfrog
+Malabar Gliding Frog
+Indian Skipper Frog
+Painted Burrowing Frog
+Common Indian Toad
+Tiger Salamander
+Red-eyed Tree Frog
+
+# --- Marine & Aquatic Animals ---
+Bottlenose Dolphin
+Common Dolphin
+Spinner Dolphin
+Humpback Whale
+Blue Whale
+Orca
+Dugong
+Irrawaddy Dolphin
+Whale Shark
+Great White Shark
+Hammerhead Shark
+Manta Ray
+Green Sea Turtle
+Olive Ridley Sea Turtle
+Leatherback Sea Turtle
+Clownfish
+Blue Tang
+Lion Fish
+Sea Horse
+Jellyfish
+Octopus
+Giant Pacific Octopus
+Blue-ringed Octopus
+Common Cuttlefish
+Giant Squid
+Blue Crab
+Horseshoe Crab
+
+# --- Insects & Arachnids ---
+Monarch Butterfly
+Common Birdwing Butterfly
+Blue Morpho Butterfly
+Indian Jezebel Butterfly
+Red Pierrot Butterfly
+Honeybee
+Carpenter Bee
+Bumblebee
+Common Dragonfly
+Common Damselfly
+Asian Giant Hornet
+Red Ant
+Black Garden Ant
+Praying Mantis
+Giant Stick Insect
+Firefly
+Common Ladybug
+House Fly
+Mosquito
+Giant African Millipede
+Emperor Scorpion
+Tarantula
+Orb Weaver Spider
+Golden Silk Orb-Weaver

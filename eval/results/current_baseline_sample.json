@@ -1,0 +1,24 @@
+{
+  "config_name": "current_baseline_sample",
+  "timestamp": "2026-10-18 11:24:33",
+  "total_images": 30,
+  "out_of_vocab": 30,
+  "top1_species_accuracy": 0.0,
+  "top5_species_accuracy": 0.0,
+  "top1_genus_accuracy": 0.0,
+  "confirmation_precision": 0.0,
+  "coverage": 3.33,
+  "avg_latency_ms": 689.6,
+  "scoring_mode": "top5_softmax",
+  "tta": "single",
+  "instant_threshold": 0.76,
+  "group_breakdown": {
+    "insects_invertebrates": {
+      "total": 30,
+      "species_top1": 0.0,
+      "genus_top1": 0.0,
+      "confirmation_precision": 0.0,
+      "confirmed_count": 1
+    }
+  }
+}
